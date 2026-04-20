@@ -4,3 +4,5 @@ __pycache__
 .venv/
 venv/
 data/
+data/*.tar.gz
+data/cifar-10-batches-py/
